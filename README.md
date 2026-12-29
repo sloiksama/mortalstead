@@ -1,3 +1,5 @@
+![MORTALSTEAD — official promotional artwork](mortalstead-cover.png)
+
 # MORTALSTEAD
 
 **OJA Interactive — From a single campfire to a living medieval settlement.**
